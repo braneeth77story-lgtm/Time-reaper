@@ -1,0 +1,3 @@
+TIME REAPER is an original terminal animation project by Braneeth Aathis.
+All computer, scanning, satellite, and network-style sequences are fictional
+visual effects. The program performs no real network scanning or system access.
